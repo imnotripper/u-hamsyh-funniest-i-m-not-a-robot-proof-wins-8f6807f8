@@ -1,0 +1,25 @@
+# Robot Proof — candidates (gate: 1-250 chars, ONE sentence, at most 25 words, proof of humanity)
+
+R1 (16w, 83c) WINNER — I rehearse phone calls in the shower, then panic and let it go to voicemail anyway.
+R2 (20w, 104c) RUNNER-UP — I once apologized to a Roomba for kicking it, then thanked it for forgiving me by cleaning under my bed.
+R3 (18w, 94c) — I still wave at my neighbor's dog through the window even though he has never once waved back.
+R4 (18w, 92c) — I have a favorite burner on the stove and I get genuinely annoyed when someone else uses it.
+R5 (18w, 85c) — I talk to my plants when they look sad, then feel judged by the one that died anyway.
+R6 (15w, 75c) — I once spent twenty minutes looking for my phone while I was talking on it.
+R7 (14w, 87c) — I check the fridge twice knowing nothing changed, because hope is a renewable resource.
+R8 (16w, 82c) — I have named every pothole on my street and I swerve around Gerald out of respect.
+R9 (15w, 81c) — I sing the wrong lyrics with total confidence and have never once looked them up.
+R10 (17w, 89c) — I cried at a microwave beep because it meant dinner was ready and nobody was coming home.
+
+# Duel ladder (pairwise vs judge rubric, order-swapped self-duel):
+# R1 > R2 — Roomba apology is a known trope; shower rehearsal is a private ritual no AI can claim.
+# R1 > R3 — waving at the dog is sweet but has no turn; R1 turns twice (rehearse -> panic -> voicemail).
+# R1 > R4 — burner annoyance is concrete but the laugh is mild; R1's self-own lands harder.
+# R1 > R5 — talking to plants is a familiar bit; R1's ritual is more specific and less heard.
+# R1 > R6 — phone-while-talking is a heard-it-before joke; fails the freshness criterion.
+# R1 > R7 — fridge-checking is a decent turn but generic; R1 names a private ritual.
+# R1 > R8 — Gerald is the freshest joke, but naming potholes is a premise, not a human tell (criterion 1).
+# R1 > R9 — wrong-lyrics confidence is relatable but thin as proof; R1 proves humanity twice over.
+# R1 > R10 — microwave-beep line is poignant, not funny; fails the laugh-first criterion.
+# Winner rationale: R1 is the only candidate that is a proof in the strict sense (a private human ritual
+# an AI cannot have), carries a concrete detail, turns twice in one breath, and stays inside 16 words.
